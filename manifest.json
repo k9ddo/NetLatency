@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "UserNetwork",
+  "version": "1.0.0",
+  "description": "Click to check the current site's response time, your connection info, and latency to 5 public DNS resolvers (Cloudflare, Google, Quad9, AdGuard).",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "UserNetwork",
+    "default_icon": "UserNetwork.png"
+  },
+  "icons": {
+    "16": "UserNetwork.png",
+    "48": "UserNetwork.png",
+    "128": "UserNetwork.png"
+  },
+  "permissions": ["activeTab", "tabs"],
+  "host_permissions": [
+    "https://1.1.1.1/*",
+    "https://1.0.0.1/*",
+    "https://dns.google/*",
+    "https://dns.quad9.net/*",
+    "https://dns.adguard-dns.com/*",
+    "https://speed.cloudflare.com/*",
+    "<all_urls>"
+  ]
+}
